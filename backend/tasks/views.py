@@ -6,9 +6,7 @@ from rest_framework.request import Request
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
-from tasks.exceptions import TaskNotFound
-from tasks.models import Task
-from tasks.selectors import get_all_tasks, get_task_by_id
+from tasks.selectors import get_all_tasks
 from tasks.serializers import TaskDoneSerializer, TaskSerializer
 from tasks.services import create_task, delete_task, mark_task_done
 

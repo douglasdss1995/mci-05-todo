@@ -1,6 +1,7 @@
 """Selectors da aplicação de tarefas — encapsula as queries ao banco."""
 
 from django.db.models import QuerySet
+
 from tasks.models import Task
 
 

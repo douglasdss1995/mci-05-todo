@@ -1,6 +1,7 @@
 """Services da aplicação de tarefas — lógica de negócio."""
 
 import structlog
+
 from tasks.exceptions import TaskNotFound
 from tasks.models import Task
 from tasks.selectors import get_task_by_id

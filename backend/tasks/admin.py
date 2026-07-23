@@ -1,6 +1,7 @@
 """Configuração do Django Admin para o modelo Task."""
 
 from django.contrib import admin
+
 from tasks.models import Task
 
 
